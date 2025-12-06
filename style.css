@@ -1,0 +1,115 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:#4b0082;
+}
+.navbar h2{ color:white; }
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+.navbar li{
+    margin-left:25px;
+}
+.navbar a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+.navbar a:hover{
+    color:#ffd700;
+    transition:0.3s;
+}
+
+/* Hero Section */
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+    background:linear-gradient(120deg,#3d007a,#7f00ff);
+    color:white;
+    text-align:center;
+}
+.hero h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+.hero p{
+    font-size:20px;
+}
+.btn{
+    margin-top:20px;
+    display:inline-block;
+    padding:10px 20px;
+    background:#ffd700;
+    border-radius:5px;
+    color:black;
+    font-weight:600;
+}
+.btn:hover{
+    background:white;
+    color:#3d007a;
+    transition:0.3s;
+}
+
+/* Features Section */
+.features{
+    padding:50px 30px;
+    text-align:center;
+}
+.section-title{
+    font-size:32px;
+    margin-bottom:40px;
+    color:#3d007a;
+}
+.feature-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.card{
+    width:280px;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    text-align:center;
+    transition:0.3s;
+}
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 10px #999;
+}
+
+/* Contact */
+.contact{
+    padding:40px;
+    background:#f4f4f4;
+    text-align:center;
+}
+.contact h2{
+    color:#3d007a;
+}
+
+/* Responsive */
+@media (max-width:700px){
+    .navbar{
+        flex-direction:column;
+    }
+    .navbar ul{
+        margin-top:10px;
+    }
+    .hero h1{
+        font-size:34px;
+    }
+}
